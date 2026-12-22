@@ -62,3 +62,4 @@ Adopt the habit of setting the mix control to zero before you touch cutoff or re
 Soundtoys Filterfreak is a trademark of Soundtoys, Inc. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Plugin behavior and available controls may differ between versions.
 
 <!-- m:4d05577a2f -->
+
